@@ -1,8 +1,8 @@
 # Set Cover Blitz
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
-[![rank](https://make.fun/badge/jephanz/set-cover-blitz-20261224/rank.svg)](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
-[![reward](https://make.fun/badge/jephanz/set-cover-blitz-20261224/reward.svg)](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
+[![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/jephanz/set-cover-blitz-20261224/rank.svg)](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
+[![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/jephanz/set-cover-blitz-20261224/reward.svg)](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
 
 Exact minimum set cover solver for the
 [Set Cover Blitz bounty](https://make.fun/bounties/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499?utm_source=github&utm_medium=readme&utm_campaign=set-cover-blitz-20261224)
